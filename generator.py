@@ -17,7 +17,8 @@ pages = [["index", "Home"],
          ["research", "Research"], 
          ["publications", "Publications"], 
          ["group", "Group"],
-         ["join", "Join Us"]] 
+         ["join", "Join Us"],
+         ["qcdesigner", "QCDesigner"]] 
          #["cirquit", "CirQuit"]]
 
 for page in pages:
