@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <!-- Google tag (gtag.js) -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BTB82PDPPS"></script>
+    <script>
+    window.dataLayer = window.dataLayer || [];
+    function gtag(){dataLayer.push(arguments);}
+    gtag('js', new Date());
+
+    gtag('config', 'G-BTB82PDPPS');
+    </script>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adam Gammon-Smith</title>
+    <link rel="stylesheet" type="text/css" href="main.css">
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css?family=Montserrat">
+</head>
+<body id="top" class="light-theme">
+    <!-- Load an icon library to show a hamburger menu (bars) on small screens -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css">
+
+    <div class="topnav" id="myTopnav">
+        <a href="javascript:void(0);" class="icon" onclick="myFunction()">
+            <i class="fa fa-bars"></i>
+          </a>
+        <a href="index.html" class="name">Adam Gammon-Smith</a>
+        <div class="topnav-right">
+			<a href="index.html">Home</a>
+			<a href="research.html">Research</a>
+			<a href="publications.html">Publications</a>
+			<a href="group.html">Group</a>
+			<a href="join.html">Join Us</a>
+			<a href="qcdesigner.html" class="active">QCDesigner</a>
+		</div>
+	</div>
+
+	<div class="container">
+		<div class="main">
+
+			<div class="header">
+			    QCDesigner
+			    <hr class="nameUnderline">
+			</div>
+			
+			<img src="images/QCDesigner-icon.png" alt="QCDesigner app icon" style="float: right; width: 128px; height: 128px; margin: 0 0 10px 20px;">
+			
+			<p><b>Beta (version 0.1).</b> QCDesigner is a free editor for drawing publication-quality quantum circuit figures. Place gates on a grid, label wires, add measurements and classical control, then export to SVG, PDF, PNG or JPEG, to LaTeX (Quantikz), to OpenQASM, or to Qiskit. It runs on macOS, Windows and Linux, and in the browser.</p>
+			
+			<p>This is an early release and I would be very grateful for feedback, bug reports and ideas.</p>
+			
+			<h2>Try it in your browser</h2>
+			
+			<div class="button-wrapper">
+			    <a class="nav-btn" href="https://qc-designer.github.io/"><i class="fa fa-globe"></i> Open QCDesigner web app</a>
+			</div>
+			<p class="small">Needs a recent version of Chrome or Edge (WebGPU). Other browsers are untested. The first load downloads about 16 MB.</p>
+			
+			<h2>Download for desktop</h2>
+			
+			<div class="button-wrapper">
+			    <a class="nav-btn" href="https://github.com/QC-Designer/qc-designer.github.io/releases/download/v0.1.0-beta/QCDesigner-0.1.0-macos-arm64.dmg"><i class="fa fa-apple"></i> macOS (Apple silicon)</a>
+			    <a class="nav-btn" href="https://github.com/QC-Designer/qc-designer.github.io/releases/download/v0.1.0-beta/QCDesigner-0.1.0-windows-x64.zip"><i class="fa fa-windows"></i> Windows (x64)</a>
+			    <a class="nav-btn" href="https://github.com/QC-Designer/qc-designer.github.io/releases/download/v0.1.0-beta/QCDesigner-0.1.0-linux-x86_64.tar.gz"><i class="fa fa-linux"></i> Linux (x86-64)</a>
+			</div>
+			<p class="small">All files and checksums are on the <a href="https://github.com/QC-Designer/qc-designer.github.io/releases/tag/v0.1.0-beta">release page</a>. The beta builds are not code-signed. On macOS, right-click the app and choose Open the first time. On Windows, choose "More info" then "Run anyway" if SmartScreen appears.</p>
+			
+			<h2>Features</h2>
+			<ul>
+			    <li> Drag-free editing: click a cell, pick a gate </li>
+			    <li> Single, multi-qubit and rotation gates, measurements, reset and classical control </li>
+			    <li> LaTeX labels rendered in the figure </li>
+			    <li> Select, copy, paste and duplicate groups of gates, with undo and redo </li>
+			    <li> Zoom and pan for circuits up to 100 wires </li>
+			    <li> Export to SVG, PDF, PNG, JPEG, Quantikz LaTeX, OpenQASM and Qiskit </li>
+			</ul>
+			
+			<h3>Privacy</h3>
+			<p>QCDesigner does not collect any data. The web app runs entirely in your browser and your circuits never leave your computer.</p>
+        </div>
+    </div>
+
+    <div class="footer">
+        <div class="small">
+            School of Physics and Astronomy, University of Nottingham, University Park, Nottingham, NG7 2RD    &emsp;&emsp;&emsp;&emsp;    
+            email: adam.gammon-smith@nottingham.ac.uk
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+    <noscript>You need to enable JavaScript to view the full site.</noscript>
+</body>
+</html>
